@@ -1,0 +1,1 @@
+The UK Government plans to have an operational Spaceport by 2020. The clock is ticking.
