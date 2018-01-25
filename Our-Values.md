@@ -1,0 +1,1 @@
+The Earth has value, thats why we should find others
