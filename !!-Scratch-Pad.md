@@ -1,13 +1,24 @@
 # The big why
 
-Aberdeen international Airport rejected our proposals to go interplanetary, so on only a budget of just one show string we created...
-
-Or
-
 The AWPR did not go far enough from Aberdeen. ASPR aims to fix that!
 
+Then...
+
+Aberdeen international Airport rejected our proposals to go interplanetary, so on only a budget of just one shoe string we created... **Aberdeen Spaceport**
+
 # To Do
-Wikipedia entry
+
+1. Wikipedia entry
+1. Location
+1. Funding
+1. Partnerships
+1. Website (domain name currently point to blogger)
+1. Facebook Page (created needs completed & published)
+1. Twitter account (created needs expanding) - bot?
+1. Slogans
+1. Graphics
+1. Logo
+1. Newspaper articles
 
 # Ideas
 
